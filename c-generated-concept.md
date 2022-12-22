@@ -1,3 +1,4 @@
+## concept generated
 |sl.no.|subfunction|concept 1|concept 2|
 |------|-----------|---------|---------|
 |01|locking module|electric lock|mechanical lock|
