@@ -5,7 +5,7 @@
 |03|iron cylider of 3cm lenght and 1cm diameter|cast iron|
 |04|buzzer|5v|
 |05|LED|5v|
-|06|finger print module|
+|06|key pad module|
 
 
 
