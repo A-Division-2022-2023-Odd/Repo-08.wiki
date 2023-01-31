@@ -9,6 +9,3 @@
 
 
 
-# calculation motor selection
-![calculations](https://user-images.githubusercontent.com/119445593/212563943-43c3934c-a7f5-4b66-a140-8a7d8dc2bea9.jpg)
-![calculations 2](https://user-images.githubusercontent.com/119445593/212564020-3f669bdb-acde-40c7-80e0-e2c50b93fdfa.jpg)
